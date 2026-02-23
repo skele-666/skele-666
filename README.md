@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a first-year computer science student who's done a bit of personal learning in the past. I've got some web dev projects here, but right now, I'm learning OOP in C++, Python, JavaScript.
+I'm a second-year computer science student who's done a bit of personal learning in the past. I've got some web dev projects here, but right now, I'm learning OOP in C++, Python, JavaScript.
 
 [![roadmap.sh](https://roadmap.sh/card/tall/68945a66614598977ed89a9f?variant=dark&roadmaps=cpp)](https://roadmap.sh)
 <!--
